@@ -25,9 +25,9 @@
 
 This community health repository centralises organisation-level documentation and shared assets for the `ingotadp` GitHub organisation:   
 
-* **`profile/README.md`** — Renders the public landing overview and live hub-and-spoke status matrix on the [IngotADP organisation page](https://github.com/ingotadp).   
-* **`assets/banners/`** — Houses shared visual branding assets used across platform repositories.   
-* **`.github/workflows/`** — Enforces the pre-merge security gate (`security-gate.yml`) on changes to organisation-level files.   
+* **`profile/README.md`** - Renders the public landing overview and live hub-and-spoke status matrix on the [IngotADP organisation page](https://github.com/ingotadp).   
+* **`assets/banners/`** - Houses shared visual branding assets used across platform repositories.   
+* **`.github/workflows/`** - Enforces the pre-merge security gate (`security-gate.yml`) on changes to organisation-level files.   
 
 </div>
 
